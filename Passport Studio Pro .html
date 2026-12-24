@@ -1,0 +1,1902 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Passport Studio Pro</title>
+  <link rel="icon" type="image/png" href="data:image/png;base64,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c01vdGlvblZpZGVvTXV0ZSI6ZmFsc2UsImlzVHJpbU1vdGlvblZpZGVvIjpmYWxzZSwiY2xpcEluZm9WYWx1ZSI6IntcIm1DZW50ZXJYXCI6MC41LFwibUNlbnRlcllcIjowLjUsXCJtV2lkdGhcIjoxLFwibUhlaWdodFwiOjEsXCJtUm90YXRpb25cIjowLFwibVJvdGF0ZVwiOjAsXCJtSEZsaXBcIjowLFwibVZGbGlwXCI6MCxcIm1Sb3RhdGlvbkVmZmVjdFwiOjAsXCJtUm90YXRlRWZmZWN0XCI6MCxcIm1IRmxpcEVmZmVjdFwiOjAsXCJtVkZsaXBFZmZlY3RcIjowLFwibUhvelBlcnNwZWN0aXZlXCI6MCxcIm1WZXJQZXJQZXJzcGVjdGl2ZVwiOjB9IiwidG9uZVZhbHVlIjoie1wiYnJpZ2h0bmVzc1wiOjEwMCxcImV4cG9zdXJlXCI6MTAwLFwiY29udHJhc3RcIjoxMDAsXCJzYXR1cmF0aW9uXCI6MTAwLFwiaHVlXCI6MTAwLFwid2JNb2RlXCI6LTEsXCJ3YlRlbXBlcmF0dXJlXCI6MTAwLFwidGludFwiOjEwMCxcInNoYWRvd1wiOjEwMCxcImhpZ2hsaWdodFwiOjEwMCxcImxpZ2h0YmFsYW5jZVwiOjEwMCxcInNoYXJwbmVzc1wiOjEwMCxcImRlZmluaXRpb25cIjoxMDAsXCJpc0JyaWdodG5lc3NJUEVcIjpmYWxzZSxcImlzRXhwb3N1cmVJUEVcIjpmYWxzZSxcImlzQ29udHJhc3RJUEVcIjpmYWxzZSxcImlzU2F0dXJhdGlvbklQRVwiOmZhbHNlfSIsImVmZmVjdFZhbHVlIjoie1wiZmlsdGVySW5kaWNhdGlvblwiOjQwOTcsXCJhbHBoYVZhbHVlXCI6MTAwLFwiZmlsdGVyVHlwZVwiOjB9IiwicG9ydHJhaXRFZmZlY3RWYWx1ZSI6IntcImVmZmVjdElkXCI6LTEsXCJlZmZlY3RMZXZlbFwiOi0xLFwiZXhpZlJvdGF0aW9uXCI6MCxcImxpZ2h0TGV2ZWxcIjowLFwidG91Y2hYXCI6MCxcInRvdWNoWVwiOjAsXCJyZWZvY3VzWFwiOi0xLFwicmVmb2N1c1lcIjotMSxcImVmZmVjdElkT3JpZ2luYWxcIjotMSxcImVmZmVjdExldmVsT3JpZ2luYWxcIjotMSxcImxpZ2h0TGV2ZWxPcmlnaW5hbFwiOi0xLFwidG91Y2hYT3JpZ2luYWxcIjowLFwidG91Y2hZT3JpZ2luYWxcIjowLFwicmVmb2N1c1hPcmlnaW5hbFwiOi0xLFwicmVmb2N1c1lPcmlnaW5hbFwiOi0xLFwid2F0ZXJNYXJrUmVtb3ZlZFwiOmZhbHNlLFwid2F0ZXJNYXJrUmVtb3ZlZE9yaWdpbmFsXCI6ZmFsc2V9IiwiaXNCbGVuZGluZyI6dHJ1ZSwiaXNOb3RSZUVkaXQiOmZhbHNlLCJzZXBWZXJzaW9uIjoiMTgwMDAwIiwibmRlVmVyc2lvbiI6MSwicmVTaXplIjowLCJpc1NjYWxlQUkiOmZhbHNlLCJyb3RhdGlvbiI6MSwiYWRqdXN0bWVudFZhbHVlIjoie1wibUNyb3BTdGF0ZVwiOjEzMTA3Nn0iLCJpc0FwcGx5U2hhcGVDb3JyZWN0aW9uIjpmYWxzZSwiaXNOZXdSZUVkaXRPbmx5IjpmYWxzZSwiaXNEZWNvUmVFZGl0T25seSI6ZmFsc2UsImlzQUlGaWx0ZXJSZUVkaXRPbmx5IjpmYWxzZSwiaXNTUGVuU0RLT25seSI6ZmFsc2UsImlzQWxwaGFJbWFnZSI6ZmFsc2V9AAChCxYAAABPcmlnaW5hbF9QYXRoX0hhc2hfS2V5MDlhZWRmZTExNGZkMTUxN2NhYmNhZmI4NDJkYzFmMmRlMTZlYzRkNzQ2Yjk0MzZiYzIwZDEyMzIwN2QyYTQ1ZC8xODY5OTkAAFELHAAAAEludGVsbGlnZW50X1Bob3RvRWRpdG9yX0RhdGFJUEVfSXNfTm90X0FwcGxpZWRTRUZIawAAAAMAAAAAAKELEgcAAHcGAAAAAKELmwAAAGUAAAAAAFELNgAAADYAAAAwAAAAU0VGVA==" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    /* ============================================================
+       DESIGN TOKENS — DARK & LIGHT THEME VARIABLES
+       ============================================================ */
+    :root, html[data-theme="dark"] {
+      --bg-root: #090c12;
+      --bg-surface: #111622;
+      --bg-card: #171e2e;
+      --bg-input: #111622;
+      --bg-hover: #1f2940;
+      --border: #253047;
+      --border-strong: #334155;
+      --text-main: #f1f5f9;
+      --text-dim: #94a3b8;
+      --text-muted: #64748b;
+      --accent-blue: #3b82f6;
+      --accent-passport: #3b82c4;
+      --accent-hair: #06b6d4;
+      --accent-skin: #f59e0b;
+      --accent-cloth: #10b981;
+      --stage-dot: rgba(255,255,255,0.045);
+      --checker-a: #1e293b;
+      --checker-b: #0f172a;
+      --shadow-card: 0 18px 42px rgba(0,0,0,0.55);
+      --modal-bg: #171e2e;
+      --kbd-bg: #1e293b;
+    }
+
+    html[data-theme="light"] {
+      --bg-root: #f1f5f9;
+      --bg-surface: #ffffff;
+      --bg-card: #f8fafc;
+      --bg-input: #ffffff;
+      --bg-hover: #e2e8f0;
+      --border: #cbd5e1;
+      --border-strong: #94a3b8;
+      --text-main: #0f172a;
+      --text-dim: #475569;
+      --text-muted: #64748b;
+      --accent-blue: #2563eb;
+      --accent-passport: #3b82c4;
+      --accent-hair: #0891b2;
+      --accent-skin: #d97706;
+      --accent-cloth: #059669;
+      --stage-dot: rgba(15,23,42,0.06);
+      --checker-a: #cbd5e1;
+      --checker-b: #e2e8f0;
+      --shadow-card: 0 14px 32px rgba(15,23,42,0.16);
+      --modal-bg: #ffffff;
+      --kbd-bg: #e2e8f0;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+      overflow: hidden;
+      background: var(--bg-root);
+      color: var(--text-main);
+      font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif;
+      font-size: 13px;
+      user-select: none;
+      transition: background 0.2s ease, color 0.2s ease;
+    }
+
+    .app-shell {
+      display: flex;
+      flex-direction: column;
+      height: 100vh;
+      overflow: hidden;
+    }
+
+    .topbar {
+      height: 56px;
+      flex-shrink: 0;
+      background: var(--bg-surface);
+      border-bottom: 1px solid var(--border);
+      padding: 0 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      z-index: 30;
+      transition: background 0.2s ease, border-color 0.2s ease;
+    }
+
+    .icon-btn {
+      width: 34px;
+      height: 34px;
+      border-radius: 8px;
+      border: 1px solid var(--border-strong);
+      background: var(--bg-card);
+      color: var(--text-main);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: all 0.15s ease;
+      flex-shrink: 0;
+    }
+    .icon-btn:hover:not(:disabled) {
+      background: var(--bg-hover);
+      border-color: var(--accent-blue);
+    }
+    .icon-btn:disabled {
+      opacity: 0.38;
+      cursor: not-allowed;
+    }
+    .icon-btn.primary {
+      background: var(--accent-blue);
+      border-color: var(--accent-blue);
+      color: #ffffff;
+    }
+    .icon-btn.primary:hover:not(:disabled) {
+      filter: brightness(1.1);
+    }
+    .icon-btn.active-show-area {
+      background: #0891b2 !important;
+      border-color: #22d3ee !important;
+      color: #ffffff !important;
+      box-shadow: 0 0 14px rgba(6, 182, 212, 0.45);
+    }
+    .icon-btn.holding {
+      background: #f59e0b !important;
+      border-color: #fbbf24 !important;
+      color: #0f172a !important;
+    }
+
+    .workspace {
+      display: flex;
+      flex: 1;
+      min-height: 0;
+      overflow: hidden;
+    }
+
+    .sidebar {
+      width: 340px;
+      flex-shrink: 0;
+      height: 100%;
+      min-height: 0;
+      overflow-y: auto;
+      overflow-x: hidden;
+      background: var(--bg-surface);
+      border-right: 1px solid var(--border);
+      padding: 12px 12px 92px 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      transition: background 0.2s ease, border-color 0.2s ease;
+    }
+
+    .sidebar::-webkit-scrollbar,
+    .canvas-stage::-webkit-scrollbar {
+      width: 7px;
+      height: 7px;
+    }
+    .sidebar::-webkit-scrollbar-track,
+    .canvas-stage::-webkit-scrollbar-track { background: transparent; }
+    .sidebar::-webkit-scrollbar-thumb,
+    .canvas-stage::-webkit-scrollbar-thumb {
+      background: var(--border-strong);
+      border-radius: 999px;
+    }
+
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 11px;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+      transition: background 0.2s ease, border-color 0.2s ease;
+    }
+
+    .card-title {
+      font-size: 10.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--text-dim);
+    }
+
+    .soft-btn {
+      background: var(--bg-input);
+      border: 1px solid var(--border-strong);
+      color: var(--text-main);
+      border-radius: 7px;
+      font-size: 11px;
+      font-weight: 600;
+      padding: 6px 10px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .soft-btn:hover:not(:disabled) { background: var(--bg-hover); }
+    .soft-btn:disabled { opacity: 0.4; cursor: not-allowed; }
+
+    /* Sliders */
+    input[type="range"] {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 100%;
+      height: 5px;
+      border-radius: 999px;
+      background: var(--border-strong);
+      outline: none;
+      cursor: pointer;
+    }
+    input[type="range"]::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      background: #ffffff;
+      border: 2px solid var(--accent-blue);
+      box-shadow: 0 1px 4px rgba(0, 0, 0, 0.4);
+      cursor: pointer;
+    }
+
+    /* Toggle Switch */
+    .switch {
+      position: relative;
+      display: inline-block;
+      width: 34px;
+      height: 18px;
+      flex-shrink: 0;
+    }
+    .switch input { opacity: 0; width: 0; height: 0; }
+    .switch-track {
+      position: absolute;
+      inset: 0;
+      background: var(--border-strong);
+      border-radius: 999px;
+      transition: 0.2s ease;
+      cursor: pointer;
+    }
+    .switch-track::before {
+      content: "";
+      position: absolute;
+      width: 14px;
+      height: 14px;
+      left: 2px;
+      top: 2px;
+      background: #fff;
+      border-radius: 50%;
+      transition: 0.2s ease;
+    }
+    .switch input:checked + .switch-track { background: var(--accent-blue); }
+    .switch input:checked + .switch-track::before { transform: translateX(16px); }
+
+    /* Canvas Stage */
+    .canvas-stage {
+      flex: 1;
+      min-width: 0;
+      min-height: 0;
+      overflow: auto;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      position: relative;
+      background-color: var(--bg-root);
+      background-image: radial-gradient(var(--stage-dot) 1px, transparent 1px);
+      background-size: 20px 20px;
+    }
+
+    .canvas-wrapper {
+      position: relative;
+      display: none;
+      border-radius: 8px;
+      overflow: hidden;
+      border: 1px solid var(--border-strong);
+      box-shadow: var(--shadow-card);
+      background-image:
+        linear-gradient(45deg, var(--checker-a) 25%, transparent 25%),
+        linear-gradient(-45deg, var(--checker-a) 25%, transparent 25%),
+        linear-gradient(45deg, transparent 75%, var(--checker-a) 75%),
+        linear-gradient(-45deg, transparent 75%, var(--checker-a) 75%);
+      background-size: 16px 16px;
+      background-position: 0 0, 0 8px, 8px -8px, -8px 0px;
+      background-color: var(--checker-b);
+    }
+    .canvas-wrapper.visible { display: inline-block; }
+
+    #previewCanvas {
+      display: block;
+      max-width: 100%;
+      height: auto;
+      touch-action: none;
+    }
+
+    #brushCursor {
+      position: fixed;
+      pointer-events: none;
+      border-radius: 50%;
+      border: 2px solid #fff;
+      box-shadow: 0 0 0 1px rgba(0,0,0,0.85);
+      transform: translate(-50%, -50%);
+      display: none;
+      z-index: 100;
+    }
+
+    /* Region & Mode Active States */
+    .tab-btn {
+      background: var(--bg-input);
+      border: 1px solid var(--border-strong);
+      color: var(--text-main);
+      cursor: pointer;
+    }
+    .tab-btn.active-blue { background: rgba(59,130,246,0.18); border-color: #3b82f6; color: #3b82f6; }
+    .tab-btn.active-hair { background: rgba(6,182,212,0.18); border-color: #06b6d4; color: #0891b2; }
+    html[data-theme="dark"] .tab-btn.active-hair { color: #67e8f9; }
+    .tab-btn.active-skin { background: rgba(245,158,11,0.18); border-color: #f59e0b; color: #d97706; }
+    html[data-theme="dark"] .tab-btn.active-skin { color: #fcd34d; }
+    .tab-btn.active-cloth { background: rgba(16,185,129,0.18); border-color: #10b981; color: #059669; }
+    html[data-theme="dark"] .tab-btn.active-cloth { color: #6ee7b7; }
+    .tab-btn.active-red { background: rgba(239,68,68,0.22); border-color: #ef4444; color: #ef4444; }
+
+    /* Dialogs */
+    .dialog-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.65);
+      backdrop-filter: blur(4px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      z-index: 150;
+    }
+    .dialog-backdrop.open { display: flex; }
+    .dialog-box {
+      background: var(--modal-bg);
+      border: 1px solid var(--border-strong);
+      color: var(--text-main);
+      border-radius: 14px;
+      width: 100%;
+      max-width: 400px;
+      box-shadow: 0 24px 60px rgba(0,0,0,0.45);
+      overflow: hidden;
+    }
+
+    kbd {
+      background: var(--kbd-bg);
+      border: 1px solid var(--border-strong);
+      color: var(--text-main);
+      border-radius: 5px;
+      padding: 2px 6px;
+      font-size: 11px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-weight: 600;
+    }
+
+    #dropOverlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(9, 12, 18, 0.85);
+      backdrop-filter: blur(4px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      z-index: 200;
+      pointer-events: none;
+    }
+    #dropOverlay.active { display: flex; }
+
+    #toast {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: var(--modal-bg);
+      color: var(--text-main);
+      border: 1px solid var(--border-strong);
+      padding: 10px 14px;
+      border-radius: 8px;
+      font-size: 12px;
+      font-weight: 500;
+      box-shadow: 0 12px 30px rgba(0,0,0,0.4);
+      opacity: 0;
+      transform: translateY(10px);
+      pointer-events: none;
+      transition: all 0.2s ease;
+      z-index: 300;
+    }
+    #toast.show { opacity: 1; transform: translateY(0); }
+
+    @media (max-width: 820px) {
+      .workspace { flex-direction: column; }
+      .sidebar { width: 100%; height: 48vh; order: 2; border-right: none; border-top: 1px solid var(--border); }
+      .canvas-stage { flex: 1; order: 1; padding: 12px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="app-shell">
+    <input type="file" id="fileInput" accept="image/*" hidden />
+
+    <!-- ============================================================
+         TOP TOOLBAR (SVG ICONS + LOGO + THEME + HOLD ORIGINAL)
+         ============================================================ -->
+    <header class="topbar">
+      <div class="flex items-center gap-2.5 shrink-0">
+        <img
+          src="data:image/png;base64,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c01vdGlvblZpZGVvTXV0ZSI6ZmFsc2UsImlzVHJpbU1vdGlvblZpZGVvIjpmYWxzZSwiY2xpcEluZm9WYWx1ZSI6IntcIm1DZW50ZXJYXCI6MC41LFwibUNlbnRlcllcIjowLjUsXCJtV2lkdGhcIjoxLFwibUhlaWdodFwiOjEsXCJtUm90YXRpb25cIjowLFwibVJvdGF0ZVwiOjAsXCJtSEZsaXBcIjowLFwibVZGbGlwXCI6MCxcIm1Sb3RhdGlvbkVmZmVjdFwiOjAsXCJtUm90YXRlRWZmZWN0XCI6MCxcIm1IRmxpcEVmZmVjdFwiOjAsXCJtVkZsaXBFZmZlY3RcIjowLFwibUhvelBlcnNwZWN0aXZlXCI6MCxcIm1WZXJQZXJQZXJzcGVjdGl2ZVwiOjB9IiwidG9uZVZhbHVlIjoie1wiYnJpZ2h0bmVzc1wiOjEwMCxcImV4cG9zdXJlXCI6MTAwLFwiY29udHJhc3RcIjoxMDAsXCJzYXR1cmF0aW9uXCI6MTAwLFwiaHVlXCI6MTAwLFwid2JNb2RlXCI6LTEsXCJ3YlRlbXBlcmF0dXJlXCI6MTAwLFwidGludFwiOjEwMCxcInNoYWRvd1wiOjEwMCxcImhpZ2hsaWdodFwiOjEwMCxcImxpZ2h0YmFsYW5jZVwiOjEwMCxcInNoYXJwbmVzc1wiOjEwMCxcImRlZmluaXRpb25cIjoxMDAsXCJpc0JyaWdodG5lc3NJUEVcIjpmYWxzZSxcImlzRXhwb3N1cmVJUEVcIjpmYWxzZSxcImlzQ29udHJhc3RJUEVcIjpmYWxzZSxcImlzU2F0dXJhdGlvbklQRVwiOmZhbHNlfSIsImVmZmVjdFZhbHVlIjoie1wiZmlsdGVySW5kaWNhdGlvblwiOjQwOTcsXCJhbHBoYVZhbHVlXCI6MTAwLFwiZmlsdGVyVHlwZVwiOjB9IiwicG9ydHJhaXRFZmZlY3RWYWx1ZSI6IntcImVmZmVjdElkXCI6LTEsXCJlZmZlY3RMZXZlbFwiOi0xLFwiZXhpZlJvdGF0aW9uXCI6MCxcImxpZ2h0TGV2ZWxcIjowLFwidG91Y2hYXCI6MCxcInRvdWNoWVwiOjAsXCJyZWZvY3VzWFwiOi0xLFwicmVmb2N1c1lcIjotMSxcImVmZmVjdElkT3JpZ2luYWxcIjotMSxcImVmZmVjdExldmVsT3JpZ2luYWxcIjotMSxcImxpZ2h0TGV2ZWxPcmlnaW5hbFwiOi0xLFwidG91Y2hYT3JpZ2luYWxcIjowLFwidG91Y2hZT3JpZ2luYWxcIjowLFwicmVmb2N1c1hPcmlnaW5hbFwiOi0xLFwicmVmb2N1c1lPcmlnaW5hbFwiOi0xLFwid2F0ZXJNYXJrUmVtb3ZlZFwiOmZhbHNlLFwid2F0ZXJNYXJrUmVtb3ZlZE9yaWdpbmFsXCI6ZmFsc2V9IiwiaXNCbGVuZGluZyI6dHJ1ZSwiaXNOb3RSZUVkaXQiOmZhbHNlLCJzZXBWZXJzaW9uIjoiMTgwMDAwIiwibmRlVmVyc2lvbiI6MSwicmVTaXplIjowLCJpc1NjYWxlQUkiOmZhbHNlLCJyb3RhdGlvbiI6MSwiYWRqdXN0bWVudFZhbHVlIjoie1wibUNyb3BTdGF0ZVwiOjEzMTA3Nn0iLCJpc0FwcGx5U2hhcGVDb3JyZWN0aW9uIjpmYWxzZSwiaXNOZXdSZUVkaXRPbmx5IjpmYWxzZSwiaXNEZWNvUmVFZGl0T25seSI6ZmFsc2UsImlzQUlGaWx0ZXJSZUVkaXRPbmx5IjpmYWxzZSwiaXNTUGVuU0RLT25seSI6ZmFsc2UsImlzQWxwaGFJbWFnZSI6ZmFsc2V9AAChCxYAAABPcmlnaW5hbF9QYXRoX0hhc2hfS2V5MDlhZWRmZTExNGZkMTUxN2NhYmNhZmI4NDJkYzFmMmRlMTZlYzRkNzQ2Yjk0MzZiYzIwZDEyMzIwN2QyYTQ1ZC8xODY5OTkAAFELHAAAAEludGVsbGlnZW50X1Bob3RvRWRpdG9yX0RhdGFJUEVfSXNfTm90X0FwcGxpZWRTRUZIawAAAAMAAAAAAKELEgcAAHcGAAAAAKELmwAAAGUAAAAAAFELNgAAADYAAAAwAAAAU0VGVA=="
+          alt="Passport Studio Pro"
+          class="w-8 h-8 rounded-lg object-cover border border-blue-500/40 shadow-sm"
+        />
+        <div class="font-bold text-sm tracking-tight" style="color:var(--text-main);">Passport Studio Pro</div>
+      </div>
+
+      <div class="flex items-center gap-1.5 overflow-x-auto py-1">
+        <!-- Open (Icon) -->
+        <button id="openBtn" class="icon-btn" title="Open Photo (O / U)" aria-label="Open Photo">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/>
+          </svg>
+        </button>
+
+        <!-- Info ('i' icon beside Open) -->
+        <button id="infoBtn" class="icon-btn" title="Information (I)" aria-label="Information">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/>
+          </svg>
+        </button>
+
+        <!-- Undo (Icon) -->
+        <button id="undoBtn" disabled class="icon-btn" title="Undo (Z / Ctrl+Z)" aria-label="Undo">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M3 7v6h6"/><path d="M21 17a9 9 0 0 0-9-9 9 9 0 0 0-6 2.3L3 13"/>
+          </svg>
+        </button>
+
+        <!-- Redo (Icon) -->
+        <button id="redoBtn" disabled class="icon-btn" title="Redo (Y / Ctrl+Y)" aria-label="Redo">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 7v6h-6"/><path d="M3 17a9 9 0 0 1 9-9 9 9 0 0 1 6 2.3L21 13"/>
+          </svg>
+        </button>
+
+        <!-- Hold Original (Eye Icon) -->
+        <button id="holdOriginalBtn" disabled class="icon-btn" title="Hold to View Original (Space)" aria-label="Hold Original">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/>
+          </svg>
+        </button>
+
+        <!-- Show Area (Icon) -->
+        <button id="topShowAreaBtn" class="icon-btn" title="Show Area Highlight" aria-label="Show Area">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/>
+          </svg>
+        </button>
+
+        <!-- Keyboard Shortcuts (Icon) -->
+        <button id="shortcutsBtn" class="icon-btn" title="Keyboard Shortcuts" aria-label="Keyboard Shortcuts">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2" y="4" width="20" height="16" rx="2" ry="2"/><line x1="6" y1="8" x2="6" y2="8"/><line x1="10" y1="8" x2="10" y2="8"/><line x1="14" y1="8" x2="14" y2="8"/><line x1="18" y1="8" x2="18" y2="8"/><line x1="6" y1="12" x2="6" y2="12"/><line x1="18" y1="12" x2="18" y2="12"/><line x1="8" y1="16" x2="16" y2="16"/>
+          </svg>
+        </button>
+
+        <!-- Theme Toggle (Sun/Moon Icon) -->
+        <button id="themeBtn" class="icon-btn" title="Toggle Theme (T)" aria-label="Toggle Theme">
+          <svg id="themeIconMoon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+          <svg id="themeIconSun" class="hidden" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+          </svg>
+        </button>
+
+        <!-- Download (Icon -> Opens Floating Dialog) -->
+        <button id="downloadBtn" disabled class="icon-btn primary" title="Download (P = PNG, S / J = JPG)" aria-label="Download">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/>
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <!-- ============================================================
+         MAIN WORKSPACE
+         ============================================================ -->
+    <div class="workspace">
+      <aside class="sidebar">
+
+        <!-- 1. Add-on (Renamed from One-time AI model manager) -->
+        <section class="card">
+          <div class="flex items-center justify-between gap-2">
+            <span class="card-title text-cyan-500">Add-on</span>
+            <span id="modelStatusBadge" class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-slate-800 text-slate-300 border border-slate-600">Checking...</span>
+          </div>
+          <div id="modelProgressWrap" class="hidden w-full bg-slate-700/40 h-2 rounded-full overflow-hidden">
+            <div id="modelProgressBar" class="bg-cyan-400 h-full transition-all duration-150" style="width: 0%;"></div>
+          </div>
+          <div class="grid grid-cols-2 gap-1.5">
+            <button id="downloadModelBtn" class="py-1.5 px-2 rounded-md bg-cyan-600 hover:bg-cyan-500 text-white text-[11px] font-semibold transition">
+              Download addon
+            </button>
+            <button id="clearModelBtn" class="soft-btn hover:!bg-red-500/20 hover:!border-red-500/50 hover:!text-red-400">
+              Delete Add-on
+            </button>
+          </div>
+        </section>
+
+        <!-- 2. Background Removal & Replacement -->
+        <section class="card">
+          <div class="flex items-center justify-between">
+            <span class="card-title">Background Removal / Replace</span>
+            <label class="switch">
+              <input type="checkbox" id="bgEnabledCheck" />
+              <span class="switch-track"></span>
+            </label>
+          </div>
+
+          <button id="runSegmentBtn" disabled class="w-full py-1.5 rounded-md bg-blue-600 hover:bg-blue-500 disabled:opacity-40 text-white text-[11.5px] font-semibold transition shadow-sm" title="Auto Remove Background (A)">
+            Auto Remove
+          </button>
+
+          <div class="grid grid-cols-6 gap-1.5" id="bgSwatches">
+            <button class="bg-swatch h-7 rounded-md border-2 border-blue-300" data-bg="#3b82c4" style="background:#3b82c4" title="Passport Blue #3B82C4"></button>
+            <button class="bg-swatch h-7 rounded-md border border-slate-500" data-bg="#FFFFFF" style="background:#FFFFFF" title="White #FFFFFF"></button>
+            <button class="bg-swatch h-7 rounded-md border border-slate-500" data-bg="#F8FAFC" style="background:#F8FAFC" title="Off-White #F8FAFC"></button>
+            <button class="bg-swatch h-7 rounded-md border border-slate-500" data-bg="#DBEAFE" style="background:#DBEAFE" title="Light Blue #DBEAFE"></button>
+            <button class="bg-swatch h-7 rounded-md border border-slate-500" data-bg="#E5E7EB" style="background:#E5E7EB" title="Light Gray #E5E7EB"></button>
+            <button class="bg-swatch h-7 rounded-md border border-slate-500 text-[9px] font-bold" style="background:var(--bg-input);color:var(--text-dim);" data-bg="transparent" title="Transparent PNG">PNG</button>
+          </div>
+
+          <div class="flex items-center justify-between gap-2">
+            <span class="text-[11px]" style="color:var(--text-dim);">Custom BG Color</span>
+            <input type="color" id="customBgColor" value="#3b82c4" class="w-10 h-6 rounded border border-slate-500 bg-transparent cursor-pointer" />
+          </div>
+
+          <div class="flex flex-col gap-1">
+            <div class="flex justify-between text-[11px]">
+              <span>Edge Threshold</span>
+              <span id="bgThresholdVal" class="font-mono" style="color:var(--text-dim);">0.50</span>
+            </div>
+            <input type="range" id="bgThreshold" min="0.10" max="0.90" step="0.01" value="0.50" />
+          </div>
+
+          <div class="flex flex-col gap-1">
+            <div class="flex justify-between text-[11px]">
+              <span>Edge Feathering</span>
+              <span id="bgFeatherVal" class="font-mono" style="color:var(--text-dim);">0.18</span>
+            </div>
+            <input type="range" id="bgFeather" min="0.02" max="0.45" step="0.01" value="0.18" />
+          </div>
+        </section>
+
+        <!-- 3. Editable Region Masks & Show Area -->
+        <section class="card">
+          <div class="flex items-center justify-between">
+            <span class="card-title">Editable Region Masks</span>
+            <button id="autoDetectBtn" disabled class="soft-btn !py-1 !px-2 !text-[10.5px]">
+              Auto-Detect
+            </button>
+          </div>
+
+          <div class="grid grid-cols-3 gap-1.5" id="regionTabs">
+            <button class="region-tab tab-btn active-skin py-1.5 rounded-md text-[11px] font-semibold flex items-center justify-center gap-1.5" data-region="skin">
+              <span class="w-2 h-2 rounded-full bg-amber-400"></span>Skin
+            </button>
+            <button class="region-tab tab-btn py-1.5 rounded-md text-[11px] font-semibold flex items-center justify-center gap-1.5" data-region="hair">
+              <span class="w-2 h-2 rounded-full bg-cyan-400"></span>Hair
+            </button>
+            <button class="region-tab tab-btn py-1.5 rounded-md text-[11px] font-semibold flex items-center justify-center gap-1.5" data-region="cloth">
+              <span class="w-2 h-2 rounded-full bg-emerald-400"></span>Cloth
+            </button>
+          </div>
+
+          <div class="flex items-center justify-between">
+            <span class="text-[12px]">Show Area (Highlight Mask)</span>
+            <label class="switch">
+              <input type="checkbox" id="showAreaCheck" />
+              <span class="switch-track"></span>
+            </label>
+          </div>
+
+          <div class="flex items-center justify-between">
+            <span class="text-[12px]">Show All Areas Together</span>
+            <label class="switch">
+              <input type="checkbox" id="showAllAreasCheck" />
+              <span class="switch-track"></span>
+            </label>
+          </div>
+
+          <div class="flex flex-col gap-1">
+            <div class="flex justify-between text-[11px]">
+              <span>Overlay Opacity</span>
+              <span id="overlayOpacityVal" class="font-mono" style="color:var(--text-dim);">45%</span>
+            </div>
+            <input type="range" id="overlayOpacity" min="10" max="90" value="45" />
+          </div>
+        </section>
+
+        <!-- 4. Mask Brush Refinement -->
+        <section class="card">
+          <div class="flex items-center justify-between">
+            <span class="card-title">Mask Brush</span>
+            <button id="featherMaskBtn" disabled class="soft-btn !py-0.5 !px-2 !text-[10.5px]">Feather</button>
+          </div>
+          <div class="grid grid-cols-3 gap-1.5" id="brushModes">
+            <button class="mode-btn tab-btn active-blue py-1.5 rounded-md text-[11px] font-semibold" data-mode="none">View</button>
+            <button class="mode-btn tab-btn py-1.5 rounded-md text-[11px] font-semibold" data-mode="paint">Paint Area</button>
+            <button class="mode-btn tab-btn py-1.5 rounded-md text-[11px] font-semibold" data-mode="erase">Erase Area</button>
+          </div>
+          <div class="flex flex-col gap-1">
+            <div class="flex justify-between text-[11px]">
+              <span>Brush Size</span>
+              <span id="brushSizeVal" class="font-mono" style="color:var(--text-dim);">32px</span>
+            </div>
+            <input type="range" id="brushSize" min="6" max="140" value="32" />
+          </div>
+          <div class="grid grid-cols-2 gap-1.5">
+            <button id="fillMaskBtn" disabled class="soft-btn">Fill</button>
+            <button id="clearMaskBtn" disabled class="soft-btn hover:!bg-red-500/20 hover:!border-red-500/50 hover:!text-red-400">Clear</button>
+          </div>
+        </section>
+
+        <!-- 5. Per-Region Sliders -->
+        <section class="card">
+          <div class="flex items-center justify-between">
+            <span class="card-title">Adjust: <span id="activeRegionLabel" class="text-amber-500">Face/Skin</span></span>
+            <button id="resetRegionBtn" disabled class="soft-btn !py-0.5 !px-2 !text-[10px]">Reset</button>
+          </div>
+
+          <div class="flex flex-col gap-1">
+            <div class="flex justify-between text-[11px]">
+              <span class="cursor-pointer" data-reset-slider="contrast" title="Double-click to reset">Contrast</span>
+              <span id="contrastVal" class="font-mono" style="color:var(--text-dim);">1.00</span>
+            </div>
+            <input type="range" id="contrastSlider" min="0.50" max="1.80" step="0.01" value="1.00" />
+          </div>
+
+          <div class="flex flex-col gap-1">
+            <div class="flex justify-between text-[11px]">
+              <span class="cursor-pointer" data-reset-slider="saturation" title="Double-click to reset">Saturation</span>
+              <span id="saturationVal" class="font-mono" style="color:var(--text-dim);">1.00</span>
+            </div>
+            <input type="range" id="saturationSlider" min="0.00" max="2.00" step="0.01" value="1.00" />
+          </div>
+
+          <div class="flex flex-col gap-1">
+            <div class="flex justify-between text-[11px]">
+              <span class="cursor-pointer" data-reset-slider="sharpness" title="Double-click to reset">Sharpness</span>
+              <span id="sharpnessVal" class="font-mono" style="color:var(--text-dim);">0</span>
+            </div>
+            <input type="range" id="sharpnessSlider" min="0" max="100" step="1" value="0" />
+          </div>
+
+          <div class="flex flex-col gap-1">
+            <div class="flex justify-between text-[11px]">
+              <span class="cursor-pointer" data-reset-slider="blur" title="Double-click to reset">Anti-Sharpness (Soften)</span>
+              <span id="blurVal" class="font-mono" style="color:var(--text-dim);">0</span>
+            </div>
+            <input type="range" id="blurSlider" min="0" max="100" step="1" value="0" />
+          </div>
+        </section>
+
+        <!-- 6. Global Scan Cleanup -->
+        <section class="card">
+          <div class="flex items-center justify-between">
+            <span class="card-title">Global Scan Cleanup</span>
+            <button id="autoBalanceBtn" disabled class="soft-btn !py-0.5 !px-2 !text-[10.5px]">Auto-Balance</button>
+          </div>
+
+          <div class="flex flex-col gap-1">
+            <div class="flex justify-between text-[11px]">
+              <span>Brightness / Exposure</span>
+              <span id="brightnessVal" class="font-mono" style="color:var(--text-dim);">1.00</span>
+            </div>
+            <input type="range" id="brightnessSlider" min="0.60" max="1.50" step="0.01" value="1.00" />
+          </div>
+
+          <div class="flex flex-col gap-1">
+            <div class="flex justify-between text-[11px]">
+              <span>Quick Border Trim</span>
+              <span id="trimVal" class="font-mono" style="color:var(--text-dim);">0%</span>
+            </div>
+            <input type="range" id="trimSlider" min="0" max="12" step="0.5" value="0" />
+          </div>
+        </section>
+
+        <!-- 7. Guides & Zoom -->
+        <section class="card">
+          <span class="card-title">Guides &amp; Zoom</span>
+
+          <div class="flex items-center justify-between gap-2">
+            <span class="text-[11px]" style="color:var(--text-dim);">Passport Guide</span>
+            <select id="passportGuideSelect" style="background:var(--bg-input);border:1px solid var(--border-strong);color:var(--text-main);" class="rounded px-2 py-1 text-[11px] outline-none">
+              <option value="none">Off</option>
+              <option value="india">India 35×45mm</option>
+              <option value="us">US 2×2 in</option>
+              <option value="eu">EU / Schengen 35×45mm</option>
+            </select>
+          </div>
+
+          <div class="grid grid-cols-3 gap-1.5" id="zoomModes">
+            <button class="zoom-btn tab-btn active-blue py-1 rounded text-[11px] font-semibold" data-zoom="fit">Fit</button>
+            <button class="zoom-btn tab-btn py-1 rounded text-[11px] font-semibold" data-zoom="100">100%</button>
+            <button class="zoom-btn tab-btn py-1 rounded text-[11px] font-semibold" data-zoom="150">150%</button>
+          </div>
+        </section>
+
+      </aside>
+
+      <!-- CANVAS PREVIEW STAGE -->
+      <main class="canvas-stage" id="canvasStage">
+        <div id="emptyState" class="max-w-md w-full text-center p-8 border-2 border-dashed rounded-2xl flex flex-col items-center gap-3" style="border-color:var(--border-strong);background:var(--bg-card);">
+          <div class="w-14 h-14 rounded-2xl bg-blue-500/15 text-blue-500 grid place-items-center text-2xl font-bold">↑</div>
+          <h2 class="text-base font-bold">Load a Passport Photo</h2>
+          <p class="text-xs leading-relaxed" style="color:var(--text-dim);">
+            Click the <strong>Open</strong> icon, drag &amp; drop an image anywhere onto this window, or paste from clipboard with <kbd>Ctrl</kbd>+<kbd>V</kbd>.
+          </p>
+          <button id="emptyOpenBtn" class="mt-1 px-4 py-2 rounded-lg bg-blue-600 hover:bg-blue-500 text-white text-xs font-semibold shadow">Choose Photo</button>
+        </div>
+
+        <div class="canvas-wrapper" id="canvasWrapper">
+          <canvas id="previewCanvas"></canvas>
+        </div>
+      </main>
+    </div>
+
+    <!-- ============================================================
+         FLOATING DIALOG: DOWNLOAD
+         ============================================================ -->
+    <div id="downloadModal" class="dialog-backdrop">
+      <div class="dialog-box">
+        <div class="px-4 py-3 flex items-center justify-between" style="border-bottom:1px solid var(--border);">
+          <h3 class="font-bold text-sm">Download Photo</h3>
+          <button id="closeDownloadModal" class="soft-btn !py-1 !px-2.5">Close</button>
+        </div>
+        <div class="p-4 flex flex-col gap-4">
+          <button id="modalDownloadPngBtn" class="w-full py-2.5 rounded-lg bg-blue-600 hover:bg-blue-500 text-white text-xs font-bold shadow flex items-center justify-center gap-2">
+            Download as PNG
+          </button>
+
+          <div class="p-3 rounded-lg flex flex-col gap-2.5" style="background:var(--bg-root);border:1px solid var(--border);">
+            <div class="flex items-center justify-between text-xs">
+              <span class="font-semibold">JPG Quality</span>
+              <div class="flex items-center gap-2 font-mono text-[11px]">
+                <span id="modalJpgQualityVal" style="color:var(--text-dim);">88%</span>
+                <span id="modalJpgEstVal" class="text-emerald-500 font-semibold">~ — KB</span>
+              </div>
+            </div>
+            <input type="range" id="modalJpgQuality" min="30" max="100" value="88" />
+            <button id="modalDownloadJpgBtn" class="w-full py-2.5 rounded-lg bg-amber-600 hover:bg-amber-500 text-white text-xs font-bold shadow flex items-center justify-center gap-2">
+              Download as JPG
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ============================================================
+         FLOATING DIALOG: INFORMATION
+         ============================================================ -->
+    <div id="infoModal" class="dialog-backdrop">
+      <div class="dialog-box">
+        <div class="px-4 py-3 flex items-center justify-between" style="border-bottom:1px solid var(--border);">
+          <h3 class="font-bold text-sm">Information</h3>
+        </div>
+        <div class="p-5 flex flex-col gap-3 text-xs leading-relaxed">
+          <p>Dear user if you have suggestion or faced bugs or problems email me on - <a href="mailto:baroariemail1@gmail.com" class="text-blue-500 font-semibold underline">baroariemail1@gmail.com</a></p>
+          <p class="font-semibold" style="color:var(--text-dim);">A software of Pabitra pal.</p>
+          <div class="pt-2 flex justify-end">
+            <button id="closeInfoModal" class="soft-btn !px-4 !py-1.5">[close]</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ============================================================
+         FLOATING DIALOG: KEYBOARD SHORTCUTS
+         ============================================================ -->
+    <div id="shortcutsModal" class="dialog-backdrop">
+      <div class="dialog-box max-w-md">
+        <div class="px-4 py-3 flex items-center justify-between" style="border-bottom:1px solid var(--border);">
+          <h3 class="font-bold text-sm">Keyboard Shortcuts</h3>
+          <button id="closeShortcutsModal" class="soft-btn !py-1 !px-2.5">Close</button>
+        </div>
+        <div class="p-4 flex flex-col gap-2 text-xs">
+          <div class="flex justify-between items-center py-1" style="border-bottom:1px solid var(--border);"><span>Open Photo</span><span><kbd>O</kbd> or <kbd>U</kbd></span></div>
+          <div class="flex justify-between items-center py-1" style="border-bottom:1px solid var(--border);"><span>Undo</span><span><kbd>Z</kbd> or <kbd>Ctrl+Z</kbd></span></div>
+          <div class="flex justify-between items-center py-1" style="border-bottom:1px solid var(--border);"><span>Redo</span><span><kbd>Y</kbd> or <kbd>Ctrl+Y</kbd></span></div>
+          <div class="flex justify-between items-center py-1" style="border-bottom:1px solid var(--border);"><span>Auto Remove BG</span><span><kbd>A</kbd></span></div>
+          <div class="flex justify-between items-center py-1" style="border-bottom:1px solid var(--border);"><span>Hold Original Image</span><span><kbd>Space</kbd></span></div>
+          <div class="flex justify-between items-center py-1" style="border-bottom:1px solid var(--border);"><span>Toggle Theme</span><span><kbd>T</kbd></span></div>
+          <div class="flex justify-between items-center py-1" style="border-bottom:1px solid var(--border);"><span>Information Dialog</span><span><kbd>I</kbd></span></div>
+          <div class="flex justify-between items-center py-1" style="border-bottom:1px solid var(--border);"><span>Download as PNG</span><span><kbd>P</kbd></span></div>
+          <div class="flex justify-between items-center py-1"><span>Download as JPG</span><span><kbd>S</kbd> or <kbd>J</kbd></span></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Drag & Drop Overlay -->
+    <div id="dropOverlay">
+      <div class="px-12 py-8 border-2 border-dashed border-blue-400 rounded-2xl bg-blue-500/10 text-blue-200 text-lg font-bold">
+        Drop photo to edit &amp; auto-remove BG
+      </div>
+    </div>
+
+    <!-- Live Brush Cursor -->
+    <div id="brushCursor"></div>
+
+    <!-- Status Toast -->
+    <div id="toast"></div>
+  </div>
+
+  <!-- ============================================================
+       MAIN ES MODULE (MediaPipe Tasks Vision + IndexedDB + Engine)
+       ============================================================ -->
+  <script type="module">
+    const MODEL_URL = 'https://storage.googleapis.com/mediapipe-models/image_segmenter/selfie_segmenter/float16/latest/selfie_segmenter.tflite';
+    const WASM_URL = 'https://cdn.jsdelivr.net/npm/@mediapipe/tasks-vision@0.10.14/wasm';
+    const IDB_NAME = 'PassportStudioDB';
+    const IDB_STORE = 'models';
+    const IDB_KEY = 'selfie_segmenter_fp16';
+    const DEFAULT_PASSPORT_BLUE = '#3b82c4';
+
+    const REGION_META = {
+      hair:  { rgb: [6, 182, 212],  label: 'Hair',      cls: 'text-cyan-500',    activeCls: 'active-hair' },
+      skin:  { rgb: [245, 158, 11], label: 'Face/Skin', cls: 'text-amber-500',   activeCls: 'active-skin' },
+      cloth: { rgb: [16, 185, 129], label: 'Cloth',     cls: 'text-emerald-500', activeCls: 'active-cloth' }
+    };
+
+    const defaultAdjust = () => ({ contrast: 1.0, saturation: 1.0, sharpness: 0, blur: 0 });
+
+    const photo = {
+      loaded: false,
+      fileName: 'passport-photo',
+      origCanvas: null,
+      width: 0,
+      height: 0,
+      trimPct: 0,
+      brightness: 1.0,
+      srcData: null,
+      blurredData: null,
+      sharpenedData: null,
+      personProb: null,
+      masks: { hair: null, skin: null, cloth: null },
+      settings: { hair: defaultAdjust(), skin: defaultAdjust(), cloth: defaultAdjust() },
+      bg: { enabled: false, color: DEFAULT_PASSPORT_BLUE, threshold: 0.50, feather: 0.18 },
+      history: [],
+      historyIdx: -1
+    };
+
+    const state = {
+      activeRegion: 'skin',
+      showArea: false,
+      showAllAreas: false,
+      overlayOpacity: 0.45,
+      brushMode: 'none',
+      brushSize: 32,
+      zoomMode: 'fit',
+      guide: 'none',
+      holdOriginal: false,
+      isBrushing: false,
+      renderPending: false,
+      segmenter: null,
+      modelDownloading: false
+    };
+
+    const $ = (id) => document.getElementById(id);
+    const previewCanvas = $('previewCanvas');
+    const previewCtx = previewCanvas.getContext('2d', { willReadFrequently: true });
+
+    let toastTimer = null;
+    function showToast(msg) {
+      const t = $('toast');
+      t.textContent = msg;
+      t.classList.add('show');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => t.classList.remove('show'), 2600);
+    }
+
+    /* ============================================================
+       THEME TOGGLE
+       ============================================================ */
+    function toggleTheme() {
+      const html = document.documentElement;
+      const next = html.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+      html.setAttribute('data-theme', next);
+      $('themeIconMoon').classList.toggle('hidden', next === 'light');
+      $('themeIconSun').classList.toggle('hidden', next === 'dark');
+    }
+
+    /* ============================================================
+       INDEXEDDB MODEL CACHE & AUTO-DOWNLOAD
+       ============================================================ */
+    function openDB() {
+      return new Promise((resolve, reject) => {
+        const req = indexedDB.open(IDB_NAME, 1);
+        req.onupgradeneeded = () => {
+          const db = req.result;
+          if (!db.objectStoreNames.contains(IDB_STORE)) db.createObjectStore(IDB_STORE);
+        };
+        req.onsuccess = () => resolve(req.result);
+        req.onerror = () => reject(req.error);
+      });
+    }
+
+    async function getCachedModel() {
+      const db = await openDB();
+      return new Promise((resolve, reject) => {
+        const tx = db.transaction(IDB_STORE, 'readonly');
+        const req = tx.objectStore(IDB_STORE).get(IDB_KEY);
+        req.onsuccess = () => resolve(req.result || null);
+        req.onerror = () => reject(req.error);
+      });
+    }
+
+    async function saveModelToCache(arrayBuffer) {
+      const db = await openDB();
+      return new Promise((resolve, reject) => {
+        const tx = db.transaction(IDB_STORE, 'readwrite');
+        const req = tx.objectStore(IDB_STORE).put(arrayBuffer, IDB_KEY);
+        req.onsuccess = () => resolve();
+        req.onerror = () => reject(req.error);
+      });
+    }
+
+    async function clearModelCache() {
+      const db = await openDB();
+      return new Promise((resolve, reject) => {
+        const tx = db.transaction(IDB_STORE, 'readwrite');
+        const req = tx.objectStore(IDB_STORE).delete(IDB_KEY);
+        req.onsuccess = () => resolve();
+        req.onerror = () => reject(req.error);
+      });
+    }
+
+    function setBadge(text, style = 'idle') {
+      const b = $('modelStatusBadge');
+      b.textContent = text;
+      const map = {
+        idle: 'bg-slate-500/15 text-slate-400 border-slate-500/40',
+        loading: 'bg-cyan-500/15 text-cyan-400 border-cyan-500/50',
+        cached: 'bg-emerald-500/15 text-emerald-500 border-emerald-500/50',
+        error: 'bg-red-500/15 text-red-400 border-red-500/50'
+      };
+      b.className = `text-[10px] font-bold px-2 py-0.5 rounded-full border ${map[style] || map.idle}`;
+    }
+
+    async function initSegmenterFromBuffer(buffer) {
+      try {
+        setBadge('Loading...', 'loading');
+        const vision = await import('https://cdn.jsdelivr.net/npm/@mediapipe/tasks-vision@0.10.14/vision_bundle.mjs');
+        const fileset = await vision.FilesetResolver.forVisionTasks(WASM_URL);
+        state.segmenter = await vision.ImageSegmenter.createFromOptions(fileset, {
+          baseOptions: { modelAssetBuffer: new Uint8Array(buffer) },
+          outputCategoryMask: false,
+          outputConfidenceMasks: true,
+          runningMode: 'IMAGE'
+        });
+        setBadge('Ready', 'cached');
+        return true;
+      } catch (err) {
+        console.warn('MediaPipe init failed:', err);
+        setBadge('Fallback', 'error');
+        return false;
+      }
+    }
+
+    async function downloadAndCacheModel() {
+      if (state.modelDownloading) return false;
+      state.modelDownloading = true;
+      const wrap = $('modelProgressWrap');
+      const bar = $('modelProgressBar');
+      wrap.classList.remove('hidden');
+      bar.style.width = '0%';
+      setBadge('Downloading 0%', 'loading');
+      try {
+        const res = await fetch(MODEL_URL);
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const total = Number(res.headers.get('content-length')) || 250000;
+        const reader = res.body.getReader();
+        const chunks = [];
+        let received = 0;
+        while (true) {
+          const { done, value } = await reader.read();
+          if (done) break;
+          chunks.push(value);
+          received += value.length;
+          const pct = Math.min(99, Math.round((received / total) * 100));
+          bar.style.width = `${pct}%`;
+          setBadge(`Downloading ${pct}%`, 'loading');
+        }
+        const merged = new Uint8Array(received);
+        let offset = 0;
+        for (const chunk of chunks) { merged.set(chunk, offset); offset += chunk.length; }
+        await saveModelToCache(merged.buffer);
+        bar.style.width = '100%';
+        const ok = await initSegmenterFromBuffer(merged.buffer);
+        setTimeout(() => wrap.classList.add('hidden'), 700);
+        state.modelDownloading = false;
+        if (ok) showToast('Add-on downloaded & cached.');
+        return ok;
+      } catch (err) {
+        console.error(err);
+        wrap.classList.add('hidden');
+        setBadge('Offline Fallback', 'error');
+        state.modelDownloading = false;
+        return false;
+      }
+    }
+
+    async function ensureModelLoaded() {
+      if (state.segmenter) return true;
+      try {
+        const cached = await getCachedModel();
+        if (cached && cached.byteLength > 10000) {
+          return await initSegmenterFromBuffer(cached);
+        }
+      } catch (e) {}
+      // Auto-download if not cached
+      return await downloadAndCacheModel();
+    }
+
+    /* ============================================================
+       UNDO / REDO HISTORY
+       ============================================================ */
+    function pushHistory() {
+      if (!photo.loaded) return;
+      const snap = {
+        hair: new Uint8Array(photo.masks.hair),
+        skin: new Uint8Array(photo.masks.skin),
+        cloth: new Uint8Array(photo.masks.cloth),
+        settings: JSON.parse(JSON.stringify(photo.settings)),
+        brightness: photo.brightness,
+        bg: { ...photo.bg }
+      };
+      photo.history = photo.history.slice(0, photo.historyIdx + 1);
+      photo.history.push(snap);
+      if (photo.history.length > 22) photo.history.shift();
+      photo.historyIdx = photo.history.length - 1;
+      updateUndoRedoUI();
+    }
+
+    function restoreHistory(idx) {
+      const snap = photo.history[idx];
+      if (!snap) return;
+      photo.masks.hair = new Uint8Array(snap.hair);
+      photo.masks.skin = new Uint8Array(snap.skin);
+      photo.masks.cloth = new Uint8Array(snap.cloth);
+      photo.settings = JSON.parse(JSON.stringify(snap.settings));
+      photo.brightness = snap.brightness;
+      photo.bg = { ...snap.bg };
+      photo.historyIdx = idx;
+      syncUI();
+      scheduleRender();
+    }
+
+    function updateUndoRedoUI() {
+      $('undoBtn').disabled = !photo.loaded || photo.historyIdx <= 0;
+      $('redoBtn').disabled = !photo.loaded || photo.historyIdx >= photo.history.length - 1;
+    }
+
+    /* ============================================================
+       IMAGE LOADING & BUFFER PRECOMPUTATION
+       ============================================================ */
+    function loadImageFile(file) {
+      if (!file || !file.type.startsWith('image/')) return showToast('Please select an image file.');
+      const reader = new FileReader();
+      reader.onload = (e) => {
+        const img = new Image();
+        img.onload = async () => {
+          const MAX = 1400;
+          let w = img.naturalWidth, h = img.naturalHeight;
+          if (w > MAX || h > MAX) {
+            const r = Math.min(MAX / w, MAX / h);
+            w = Math.round(w * r); h = Math.round(h * r);
+          }
+          const orig = document.createElement('canvas');
+          orig.width = w; orig.height = h;
+          orig.getContext('2d').drawImage(img, 0, 0, w, h);
+
+          photo.loaded = true;
+          photo.fileName = file.name ? file.name.replace(/\.[^/.]+$/, '') : 'passport-photo';
+          photo.origCanvas = orig;
+          photo.trimPct = 0;
+          photo.brightness = 1.0;
+          photo.settings = { hair: defaultAdjust(), skin: defaultAdjust(), cloth: defaultAdjust() };
+          photo.bg = { enabled: false, color: DEFAULT_PASSPORT_BLUE, threshold: 0.50, feather: 0.18 };
+          photo.history = [];
+          photo.historyIdx = -1;
+
+          rebuildWorkingBuffers(true);
+        };
+        img.src = e.target.result;
+      };
+      reader.readAsDataURL(file);
+    }
+
+    async function rebuildWorkingBuffers(autoRemoveBg = false) {
+      if (!photo.origCanvas) return;
+      const ow = photo.origCanvas.width, oh = photo.origCanvas.height;
+      const padX = Math.round(ow * (photo.trimPct / 100));
+      const padY = Math.round(oh * (photo.trimPct / 100));
+      const w = Math.max(64, ow - padX * 2);
+      const h = Math.max(64, oh - padY * 2);
+
+      photo.width = w; photo.height = h;
+      const off = document.createElement('canvas');
+      off.width = w; off.height = h;
+      const octx = off.getContext('2d', { willReadFrequently: true });
+      octx.drawImage(photo.origCanvas, padX, padY, w, h, 0, 0, w, h);
+      photo.srcData = octx.getImageData(0, 0, w, h);
+
+      // Soft blur for Anti-Sharpness
+      const bc = document.createElement('canvas');
+      bc.width = w; bc.height = h;
+      const bctx = bc.getContext('2d', { willReadFrequently: true });
+      bctx.filter = 'blur(3px)';
+      bctx.drawImage(off, 0, 0);
+      bctx.filter = 'none';
+      photo.blurredData = bctx.getImageData(0, 0, w, h);
+
+      // Unsharp mask for Sharpness
+      const sharp = new ImageData(w, h);
+      const sd = photo.srcData.data, bd = photo.blurredData.data, hd = sharp.data;
+      for (let i = 0; i < sd.length; i += 4) {
+        hd[i]     = Math.max(0, Math.min(255, sd[i]     + (sd[i]     - bd[i])     * 1.6));
+        hd[i + 1] = Math.max(0, Math.min(255, sd[i + 1] + (sd[i + 1] - bd[i + 1]) * 1.6));
+        hd[i + 2] = Math.max(0, Math.min(255, sd[i + 2] + (sd[i + 2] - bd[i + 2]) * 1.6));
+        hd[i + 3] = sd[i + 3];
+      }
+      photo.sharpenedData = sharp;
+
+      photo.masks.hair = new Uint8Array(w * h);
+      photo.masks.skin = new Uint8Array(w * h);
+      photo.masks.cloth = new Uint8Array(w * h);
+      photo.personProb = new Float32Array(w * h).fill(1);
+
+      previewCanvas.width = w;
+      previewCanvas.height = h;
+      syncUI(); applyZoom(); scheduleRender();
+
+      if (autoRemoveBg) {
+        // Ensure model is downloaded/initialized if not yet ready
+        await ensureModelLoaded();
+        await runAutoRemove(true);
+      } else {
+        autoDetectComponents();
+        scheduleRender();
+      }
+    }
+
+    /* ============================================================
+       AUTO REMOVE (MediaPipe Selfie Segmenter + Passport Blue)
+       ============================================================ */
+    async function runAutoRemove(silent = false) {
+      if (!photo.loaded) return;
+      const { width: w, height: h } = photo;
+      let usedAI = false;
+
+      if (state.segmenter) {
+        try {
+          const temp = document.createElement('canvas');
+          temp.width = w; temp.height = h;
+          temp.getContext('2d').putImageData(photo.srcData, 0, 0);
+          const result = state.segmenter.segment(temp);
+          if (result.confidenceMasks && result.confidenceMasks.length > 0) {
+            const conf = result.confidenceMasks[0];
+            const raw = conf.getAsFloat32Array();
+            const out = new Float32Array(w * h);
+            if (raw.length === w * h) {
+              out.set(raw);
+            } else {
+              const mw = conf.width, mh = conf.height;
+              for (let y = 0; y < h; y++) {
+                const sy = Math.min(mh - 1, Math.floor((y / h) * mh));
+                for (let x = 0; x < w; x++) {
+                  const sx = Math.min(mw - 1, Math.floor((x / w) * mw));
+                  out[y * w + x] = raw[sy * mw + sx];
+                }
+              }
+            }
+            photo.personProb = out;
+            result.close();
+            usedAI = true;
+          }
+        } catch (err) {
+          console.warn('Segmentation error:', err);
+        }
+      }
+
+      if (!usedAI) {
+        // Corner color-distance fallback when offline before caching
+        const d = photo.srcData.data;
+        const samplePts = [[4,4],[w-5,4],[4,Math.floor(h*0.28)],[w-5,Math.floor(h*0.28)],[Math.floor(w*0.5),4]];
+        let bgR = 0, bgG = 0, bgB = 0;
+        for (const [sx, sy] of samplePts) {
+          const i = (sy * w + sx) * 4;
+          bgR += d[i]; bgG += d[i+1]; bgB += d[i+2];
+        }
+        bgR /= samplePts.length; bgG /= samplePts.length; bgB /= samplePts.length;
+
+        const prob = new Float32Array(w * h);
+        for (let y = 0; y < h; y++) {
+          const ny = y / h;
+          for (let x = 0; x < w; x++) {
+            const nx = x / w;
+            const p = y * w + x;
+            const i = p * 4;
+            const dist = Math.hypot(d[i] - bgR, d[i+1] - bgG, d[i+2] - bgB);
+            const inPortrait = (Math.abs(nx - 0.5) < 0.43 && ny > 0.03) || (ny > 0.62 && Math.abs(nx - 0.5) < 0.49);
+            prob[p] = (dist > 36 && inPortrait) ? Math.min(1, (dist - 24) / 48) : 0;
+          }
+        }
+        photo.personProb = prob;
+      }
+
+      // Default to Passport Blue whenever BG is removed
+      photo.bg.enabled = true;
+      photo.bg.color = DEFAULT_PASSPORT_BLUE;
+      $('customBgColor').value = DEFAULT_PASSPORT_BLUE;
+      highlightBgSwatch(DEFAULT_PASSPORT_BLUE);
+
+      autoDetectComponents();
+      pushHistory();
+      syncUI();
+      scheduleRender();
+      if (!silent) {
+        showToast(usedAI ? 'Background removed (Passport Blue).' : 'Fallback cutout applied (Passport Blue).');
+      } else if (usedAI) {
+        showToast('Auto-removed background with Passport Blue.');
+      }
+    }
+
+    function highlightBgSwatch(color) {
+      document.querySelectorAll('.bg-swatch').forEach(b => {
+        const match = b.dataset.bg.toLowerCase() === color.toLowerCase();
+        b.classList.toggle('border-blue-300', match);
+        b.classList.toggle('border-2', match);
+      });
+    }
+
+    /* ============================================================
+       IMPROVED ADAPTIVE FACE/SKIN, HAIR & CLOTH DETECTION
+       ============================================================ */
+    function featherMask(mask, w, h, radius = 2) {
+      const tmp = new Uint8Array(w * h);
+      for (let y = 0; y < h; y++) {
+        const row = y * w;
+        for (let x = 0; x < w; x++) {
+          let sum = 0, cnt = 0;
+          for (let k = Math.max(0, x - radius); k <= Math.min(w - 1, x + radius); k++) {
+            sum += mask[row + k]; cnt++;
+          }
+          tmp[row + x] = sum / cnt;
+        }
+      }
+      for (let y = 0; y < h; y++) {
+        for (let x = 0; x < w; x++) {
+          let sum = 0, cnt = 0;
+          for (let k = Math.max(0, y - radius); k <= Math.min(h - 1, y + radius); k++) {
+            sum += tmp[k * w + x]; cnt++;
+          }
+          mask[y * w + x] = sum / cnt;
+        }
+      }
+    }
+
+    function rgbToYCbCr(r, g, b) {
+      return [
+        0.299 * r + 0.587 * g + 0.114 * b,
+        128 - 0.168736 * r - 0.331264 * g + 0.5 * b,
+        128 + 0.5 * r - 0.418688 * g - 0.081312 * b
+      ];
+    }
+
+    function autoDetectComponents() {
+      if (!photo.loaded) return;
+      const { width: w, height: h, srcData, personProb, masks } = photo;
+      const d = srcData.data;
+
+      masks.hair.fill(0);
+      masks.skin.fill(0);
+      masks.cloth.fill(0);
+
+      // 1. Find bounding box of the person mask for anatomical priors
+      let minX = w, maxX = 0, minY = h, maxY = 0;
+      for (let y = 0; y < h; y += 2) {
+        for (let x = 0; x < w; x += 2) {
+          if (personProb[y * w + x] >= 0.45) {
+            if (x < minX) minX = x;
+            if (x > maxX) maxX = x;
+            if (y < minY) minY = y;
+            if (y > maxY) maxY = y;
+          }
+        }
+      }
+      if (maxX <= minX || maxY <= minY) { minX = 0; maxX = w; minY = 0; maxY = h; }
+      const pCx = (minX + maxX) * 0.5;
+      const pW = maxX - minX;
+      const pH = maxY - minY;
+
+      // 2. Sample median/average skin color from the center-face region (handles faded/yellowish casts!)
+      const cbs = [], crs = [], lumas = [];
+      const sy0 = Math.floor(minY + pH * 0.24), sy1 = Math.floor(minY + pH * 0.46);
+      const sx0 = Math.floor(pCx - pW * 0.12), sx1 = Math.floor(pCx + pW * 0.12);
+      for (let y = Math.max(0, sy0); y < Math.min(h, sy1); y += 2) {
+        for (let x = Math.max(0, sx0); x < Math.min(w, sx1); x += 2) {
+          const p = y * w + x;
+          if (personProb[p] < 0.5) continue;
+          const i = p * 4;
+          const [yL, cb, cr] = rgbToYCbCr(d[i], d[i+1], d[i+2]);
+          if (yL > 45 && yL < 245 && cr > 120) {
+            lumas.push(yL); cbs.push(cb); crs.push(cr);
+          }
+        }
+      }
+      lumas.sort((a,b) => a-b); cbs.sort((a,b) => a-b); crs.sort((a,b) => a-b);
+      const midIdx = Math.floor(cbs.length * 0.5);
+      const refCb = cbs.length ? cbs[midIdx] : 105;
+      const refCr = crs.length ? crs[midIdx] : 150;
+      const refY  = lumas.length ? lumas[midIdx] : 145;
+
+      // 3. Adaptive Multi-Space Classification strictly inside Person Mask
+      const faceCenterY = minY + pH * 0.36;
+      const faceRx = pW * 0.29;
+      const faceRy = pH * 0.27;
+
+      for (let y = 0; y < h; y++) {
+        const ny = (y - minY) / Math.max(1, pH);
+        for (let x = 0; x < w; x++) {
+          const p = y * w + x;
+          if (personProb[p] < 0.45) continue; // Strict outer person boundary
+
+          const i = p * 4;
+          const r = d[i], g = d[i+1], b = d[i+2];
+          const [yL, cb, cr] = rgbToYCbCr(r, g, b);
+          const maxC = Math.max(r, g, b), minC = Math.min(r, g, b);
+          const sat = maxC === 0 ? 0 : (maxC - minC) / maxC;
+          const cx = Math.abs(x - pCx) / Math.max(1, pW);
+
+          // Distance from adaptive sampled face color
+          const distCbCr = Math.hypot((cb - refCb) * 1.15, (cr - refCr) * 1.0);
+          const isAdaptiveSkin = (distCbCr < 24 && yL > Math.max(32, refY - 95) && yL < 248 && r >= b - 10);
+          const isClassicSkin = (cb >= 74 && cb <= 130 && cr >= 128 && cr <= 180 && yL > 35 && r > g * 0.92);
+
+          // Anatomical elliptical face + neck prior
+          const dxF = (x - pCx) / Math.max(1, faceRx);
+          const dyF = (y - faceCenterY) / Math.max(1, faceRy);
+          const inFaceEllipse = (dxF * dxF + dyF * dyF) <= 1.05;
+          const inNeckBand = ny >= 0.50 && ny <= 0.78 && cx <= 0.19;
+
+          if ((isAdaptiveSkin || isClassicSkin) && (inFaceEllipse || inNeckBand)) {
+            masks.skin[p] = 255;
+          } else if (ny <= 0.48 && cx <= 0.42 && yL < Math.min(108, refY - 28) && sat < 0.58) {
+            masks.hair[p] = 255;
+          }
+        }
+      }
+
+      // 4. Morphological Hole-Filling inside face ellipse (protects eyes/pupils/eyebrows/lips)
+      const skinFilled = new Uint8Array(masks.skin);
+      for (let y = 6; y < h - 6; y++) {
+        const dyF = (y - faceCenterY) / Math.max(1, faceRy);
+        if (Math.abs(dyF) > 0.92) continue;
+        for (let x = 6; x < w - 6; x++) {
+          const p = y * w + x;
+          if (masks.skin[p] > 120) continue;
+          const dxF = (x - pCx) / Math.max(1, faceRx);
+          if (dxF * dxF + dyF * dyF > 0.92) continue;
+          // Enclosed hole inside skin region -> fill cleanly & clear hair
+          if ((masks.skin[p - 8] > 128 || masks.skin[p - 16] > 128) &&
+              (masks.skin[p + 8] > 128 || masks.skin[p + 16] > 128) &&
+              (masks.skin[p - w * 6] > 128 || masks.skin[p - w * 12] > 128) &&
+              (masks.skin[p + w * 6] > 128 || masks.skin[p + w * 12] > 128)) {
+            skinFilled[p] = 255;
+            masks.hair[p] = 0;
+          }
+        }
+      }
+      masks.skin.set(skinFilled);
+
+      // 5. Cloth Mask = Remaining lower person mask MINUS Hair MINUS Skin (zero rectangular box)
+      for (let y = 0; y < h; y++) {
+        const ny = (y - minY) / Math.max(1, pH);
+        if (ny < 0.48) continue;
+        for (let x = 0; x < w; x++) {
+          const p = y * w + x;
+          if (personProb[p] >= 0.45 && masks.hair[p] < 100 && masks.skin[p] < 100) {
+            masks.cloth[p] = 255;
+          }
+        }
+      }
+
+      featherMask(masks.hair, w, h, 2);
+      featherMask(masks.skin, w, h, 2);
+      featherMask(masks.cloth, w, h, 2);
+    }
+
+    /* ============================================================
+       RENDERING PIPELINE
+       ============================================================ */
+    function hexToRgb(hex) {
+      const m = /^#?([a-f\d]{2})([a-f\d]{2})([a-f\d]{2})$/i.exec(hex);
+      return m ? [parseInt(m[1], 16), parseInt(m[2], 16), parseInt(m[3], 16)] : [59, 130, 196];
+    }
+
+    function renderToImageData(includeOverlay) {
+      const { width: w, height: h, srcData, blurredData, sharpenedData, masks, settings, personProb, bg, brightness } = photo;
+      const out = new ImageData(w, h);
+      const src = srcData.data, blurD = blurredData.data, sharpD = sharpenedData.data, dst = out.data;
+
+      const sS = settings.skin, sH = settings.hair, sC = settings.cloth;
+      const skinSharp = sS.sharpness / 100, hairSharp = sH.sharpness / 100, clothSharp = sC.sharpness / 100;
+      const skinBlur = sS.blur / 100, hairBlur = sH.blur / 100, clothBlur = sC.blur / 100;
+
+      const bgIsTrans = bg.color === 'transparent';
+      const bgRgb = bgIsTrans ? [0,0,0] : hexToRgb(bg.color);
+      const lowEdge = bg.threshold - bg.feather;
+      const highEdge = bg.threshold + bg.feather;
+      const invEdge = 1 / Math.max(0.01, highEdge - lowEdge);
+
+      for (let i = 0; i < src.length; i += 4) {
+        const p = i >> 2;
+        const wS = masks.skin[p] / 255;
+        const wH = masks.hair[p] / 255;
+        const wC = masks.cloth[p] / 255;
+
+        const contrast = 1 + wS * (sS.contrast - 1) + wH * (sH.contrast - 1) + wC * (sC.contrast - 1);
+        const sat = 1 + wS * (sS.saturation - 1) + wH * (sH.saturation - 1) + wC * (sC.saturation - 1);
+        const sharp = Math.min(1, wS * skinSharp + wH * hairSharp + wC * clothSharp);
+        const anti = Math.min(1, wS * skinBlur + wH * hairBlur + wC * clothBlur);
+        const origW = Math.max(0, 1 - sharp - anti);
+
+        let r = (src[i]     * origW + sharpD[i]     * sharp + blurD[i]     * anti) * brightness;
+        let g = (src[i + 1] * origW + sharpD[i + 1] * sharp + blurD[i + 1] * anti) * brightness;
+        let b = (src[i + 2] * origW + sharpD[i + 2] * sharp + blurD[i + 2] * anti) * brightness;
+
+        r = (r - 128) * contrast + 128;
+        g = (g - 128) * contrast + 128;
+        b = (b - 128) * contrast + 128;
+
+        const luma = 0.299 * r + 0.587 * g + 0.114 * b;
+        r = luma + (r - luma) * sat;
+        g = luma + (g - luma) * sat;
+        b = luma + (b - luma) * sat;
+
+        r = r < 0 ? 0 : (r > 255 ? 255 : r);
+        g = g < 0 ? 0 : (g > 255 ? 255 : g);
+        b = b < 0 ? 0 : (b > 255 ? 255 : b);
+
+        let a = 255;
+        if (bg.enabled && personProb) {
+          const t = Math.max(0, Math.min(1, (personProb[p] - lowEdge) * invEdge));
+          const fgAlpha = t * t * (3 - 2 * t);
+          if (bgIsTrans) {
+            a = Math.round(fgAlpha * 255);
+          } else {
+            r = r * fgAlpha + bgRgb[0] * (1 - fgAlpha);
+            g = g * fgAlpha + bgRgb[1] * (1 - fgAlpha);
+            b = b * fgAlpha + bgRgb[2] * (1 - fgAlpha);
+          }
+        }
+
+        if (includeOverlay) {
+          const ov = state.overlayOpacity;
+          if (state.showAllAreas) {
+            if (wH > 0.01) { const k = wH * ov * 0.9; r = r*(1-k)+6*k; g = g*(1-k)+182*k; b = b*(1-k)+212*k; }
+            if (wS > 0.01) { const k = wS * ov * 0.9; r = r*(1-k)+245*k; g = g*(1-k)+158*k; b = b*(1-k)+11*k; }
+            if (wC > 0.01) { const k = wC * ov * 0.9; r = r*(1-k)+16*k; g = g*(1-k)+185*k; b = b*(1-k)+129*k; }
+          } else if (state.showArea) {
+            const wA = state.activeRegion === 'hair' ? wH : (state.activeRegion === 'skin' ? wS : wC);
+            if (wA > 0.01) {
+              const col = REGION_META[state.activeRegion].rgb;
+              const k = wA * ov;
+              r = r * (1 - k) + col[0] * k;
+              g = g * (1 - k) + col[1] * k;
+              b = b * (1 - k) + col[2] * k;
+            }
+          }
+        }
+
+        dst[i] = r; dst[i+1] = g; dst[i+2] = b; dst[i+3] = a;
+      }
+      return out;
+    }
+
+    function drawPassportGuides(ctx, w, h) {
+      if (state.guide === 'none') return;
+      ctx.save();
+      ctx.strokeStyle = 'rgba(34, 211, 238, 0.85)';
+      ctx.lineWidth = Math.max(1.5, w * 0.003);
+      ctx.setLineDash([8, 6]);
+      ctx.beginPath(); ctx.moveTo(w / 2, 0); ctx.lineTo(w / 2, h); ctx.stroke();
+
+      const ratios = {
+        india: { top: 0.08, eye: 0.42, chin: 0.72 },
+        us:    { top: 0.10, eye: 0.40, chin: 0.68 },
+        eu:    { top: 0.08, eye: 0.44, chin: 0.74 }
+      }[state.guide];
+
+      ctx.strokeStyle = 'rgba(250, 204, 21, 0.9)';
+      ctx.beginPath();
+      ctx.moveTo(0, h * ratios.top); ctx.lineTo(w, h * ratios.top);
+      ctx.moveTo(0, h * ratios.chin); ctx.lineTo(w, h * ratios.chin);
+      ctx.stroke();
+
+      ctx.strokeStyle = 'rgba(52, 211, 153, 0.9)';
+      ctx.beginPath(); ctx.moveTo(0, h * ratios.eye); ctx.lineTo(w, h * ratios.eye); ctx.stroke();
+
+      ctx.setLineDash([]);
+      ctx.strokeStyle = 'rgba(255,255,255,0.45)';
+      ctx.beginPath();
+      ctx.ellipse(w / 2, h * ((ratios.top + ratios.chin) / 2), w * 0.24, h * ((ratios.chin - ratios.top) / 2), 0, 0, Math.PI * 2);
+      ctx.stroke();
+      ctx.restore();
+    }
+
+    function renderNow() {
+      state.renderPending = false;
+      if (!photo.loaded) return;
+
+      previewCtx.clearRect(0, 0, photo.width, photo.height);
+      if (state.holdOriginal) {
+        previewCtx.putImageData(photo.srcData, 0, 0);
+        return;
+      }
+
+      const includeOverlay = state.showArea || state.showAllAreas;
+      previewCtx.putImageData(renderToImageData(includeOverlay), 0, 0);
+
+      drawPassportGuides(previewCtx, photo.width, photo.height);
+    }
+
+    function scheduleRender() {
+      if (state.renderPending) return;
+      state.renderPending = true;
+      requestAnimationFrame(renderNow);
+    }
+
+    /* ============================================================
+       EXPORT FUNCTIONS (CLEAN PNG & JPG WITH KB ESTIMATOR)
+       ============================================================ */
+    function estimateJpgSize() {
+      if (!photo.loaded) return;
+      const tmp = document.createElement('canvas');
+      tmp.width = photo.width; tmp.height = photo.height;
+      const tctx = tmp.getContext('2d');
+      tctx.fillStyle = '#ffffff'; tctx.fillRect(0, 0, photo.width, photo.height);
+      tctx.putImageData(renderToImageData(false), 0, 0);
+      const q = Number($('modalJpgQuality').value) / 100;
+      const dataUrl = tmp.toDataURL('image/jpeg', q);
+      const kb = Math.round(((dataUrl.length - 22) * 0.75) / 1024);
+      $('modalJpgEstVal').textContent = `~ ${kb} KB`;
+    }
+
+    function downloadPNG() {
+      if (!photo.loaded) return;
+      const c = document.createElement('canvas'); c.width = photo.width; c.height = photo.height;
+      c.getContext('2d').putImageData(renderToImageData(false), 0, 0);
+      const a = document.createElement('a'); a.download = `${photo.fileName}-passport.png`; a.href = c.toDataURL('image/png'); a.click();
+      showToast('Downloaded PNG.');
+    }
+
+    function downloadJPG() {
+      if (!photo.loaded) return;
+      const c = document.createElement('canvas'); c.width = photo.width; c.height = photo.height;
+      const ctx = c.getContext('2d'); ctx.fillStyle = '#ffffff'; ctx.fillRect(0, 0, photo.width, photo.height);
+      ctx.putImageData(renderToImageData(false), 0, 0);
+      const q = Number($('modalJpgQuality').value) / 100;
+      const a = document.createElement('a'); a.download = `${photo.fileName}-passport.jpg`; a.href = c.toDataURL('image/jpeg', q); a.click();
+      showToast('Downloaded JPG.');
+    }
+
+    /* ============================================================
+       UI SYNC
+       ============================================================ */
+    function setShowArea(val) {
+      state.showArea = Boolean(val);
+      $('showAreaCheck').checked = state.showArea;
+      $('topShowAreaBtn').classList.toggle('active-show-area', state.showArea);
+      scheduleRender();
+    }
+
+    function setHoldOriginal(active) {
+      if (!photo.loaded) return;
+      state.holdOriginal = Boolean(active);
+      $('holdOriginalBtn').classList.toggle('holding', state.holdOriginal);
+      scheduleRender();
+    }
+
+    function applyZoom() {
+      if (!photo.loaded) return;
+      if (state.zoomMode === 'fit') {
+        previewCanvas.style.width = '';
+        previewCanvas.style.maxWidth = '100%';
+        previewCanvas.style.maxHeight = 'calc(100vh - 110px)';
+      } else {
+        const sc = state.zoomMode === '100' ? 1 : 1.5;
+        previewCanvas.style.maxWidth = 'none';
+        previewCanvas.style.maxHeight = 'none';
+        previewCanvas.style.width = `${Math.round(photo.width * sc)}px`;
+      }
+    }
+
+    function syncUI() {
+      const loaded = photo.loaded;
+      ['downloadBtn','holdOriginalBtn','resetRegionBtn','runSegmentBtn','autoDetectBtn','featherMaskBtn','fillMaskBtn','clearMaskBtn','autoBalanceBtn'].forEach(id => {
+        $(id).disabled = !loaded;
+      });
+      $('emptyState').style.display = loaded ? 'none' : 'flex';
+      $('canvasWrapper').classList.toggle('visible', loaded);
+
+      const reg = photo.settings[state.activeRegion];
+      $('contrastSlider').value = reg.contrast; $('contrastVal').textContent = reg.contrast.toFixed(2);
+      $('saturationSlider').value = reg.saturation; $('saturationVal').textContent = reg.saturation.toFixed(2);
+      $('sharpnessSlider').value = reg.sharpness; $('sharpnessVal').textContent = String(reg.sharpness);
+      $('blurSlider').value = reg.blur; $('blurVal').textContent = String(reg.blur);
+
+      $('brightnessSlider').value = photo.brightness; $('brightnessVal').textContent = photo.brightness.toFixed(2);
+      $('trimSlider').value = photo.trimPct; $('trimVal').textContent = `${photo.trimPct}%`;
+      $('bgEnabledCheck').checked = photo.bg.enabled;
+      $('bgThreshold').value = photo.bg.threshold; $('bgThresholdVal').textContent = photo.bg.threshold.toFixed(2);
+      $('bgFeather').value = photo.bg.feather; $('bgFeatherVal').textContent = photo.bg.feather.toFixed(2);
+      highlightBgSwatch(photo.bg.color);
+      updateUndoRedoUI();
+    }
+
+    /* ============================================================
+       DIALOG HELPERS
+       ============================================================ */
+    const openModal = (id) => $(id).classList.add('open');
+    const closeModal = (id) => $(id).classList.remove('open');
+    document.querySelectorAll('.dialog-backdrop').forEach(bd => {
+      bd.addEventListener('click', (e) => { if (e.target === bd) bd.classList.remove('open'); });
+    });
+
+    /* ============================================================
+       EVENT LISTENERS
+       ============================================================ */
+    $('openBtn').addEventListener('click', () => $('fileInput').click());
+    $('emptyOpenBtn').addEventListener('click', () => $('fileInput').click());
+    $('fileInput').addEventListener('change', (e) => {
+      if (e.target.files[0]) { loadImageFile(e.target.files[0]); e.target.value = ''; }
+    });
+
+    $('infoBtn').addEventListener('click', () => openModal('infoModal'));
+    $('closeInfoModal').addEventListener('click', () => closeModal('infoModal'));
+    $('shortcutsBtn').addEventListener('click', () => openModal('shortcutsModal'));
+    $('closeShortcutsModal').addEventListener('click', () => closeModal('shortcutsModal'));
+    $('themeBtn').addEventListener('click', toggleTheme);
+
+    $('downloadBtn').addEventListener('click', () => { if (!photo.loaded) return; estimateJpgSize(); openModal('downloadModal'); });
+    $('closeDownloadModal').addEventListener('click', () => closeModal('downloadModal'));
+    $('modalDownloadPngBtn').addEventListener('click', () => { downloadPNG(); closeModal('downloadModal'); });
+    $('modalDownloadJpgBtn').addEventListener('click', () => { downloadJPG(); closeModal('downloadModal'); });
+    $('modalJpgQuality').addEventListener('input', (e) => {
+      $('modalJpgQualityVal').textContent = `${e.target.value}%`;
+      estimateJpgSize();
+    });
+
+    // Hold Original button
+    const holdBtn = $('holdOriginalBtn');
+    holdBtn.addEventListener('pointerdown', () => setHoldOriginal(true));
+    holdBtn.addEventListener('pointerup', () => setHoldOriginal(false));
+    holdBtn.addEventListener('pointerleave', () => { if (state.holdOriginal) setHoldOriginal(false); });
+    holdBtn.addEventListener('pointercancel', () => setHoldOriginal(false));
+
+    // Drag & Drop + Paste
+    let dragCnt = 0;
+    window.addEventListener('dragenter', (e) => { e.preventDefault(); dragCnt++; $('dropOverlay').classList.add('active'); });
+    window.addEventListener('dragleave', (e) => { e.preventDefault(); dragCnt = Math.max(0, dragCnt - 1); if (!dragCnt) $('dropOverlay').classList.remove('active'); });
+    window.addEventListener('dragover', (e) => e.preventDefault());
+    window.addEventListener('drop', (e) => {
+      e.preventDefault(); dragCnt = 0; $('dropOverlay').classList.remove('active');
+      if (e.dataTransfer.files[0]) loadImageFile(e.dataTransfer.files[0]);
+    });
+    window.addEventListener('paste', (e) => {
+      for (const item of (e.clipboardData?.items || [])) {
+        if (item.type.startsWith('image/')) { loadImageFile(item.getAsFile()); break; }
+      }
+    });
+
+    // Add-on Controls
+    $('downloadModelBtn').addEventListener('click', downloadAndCacheModel);
+    $('clearModelBtn').addEventListener('click', async () => {
+      await clearModelCache();
+      state.segmenter = null;
+      setBadge('Not Downloaded', 'idle');
+      showToast('Add-on deleted.');
+    });
+
+    // BG Controls
+    $('bgEnabledCheck').addEventListener('change', (e) => { photo.bg.enabled = e.target.checked; scheduleRender(); });
+    $('runSegmentBtn').addEventListener('click', async () => { await ensureModelLoaded(); await runAutoRemove(false); });
+    $('bgSwatches').addEventListener('click', (e) => {
+      const sw = e.target.closest('.bg-swatch');
+      if (!sw) return;
+      photo.bg.color = sw.dataset.bg;
+      photo.bg.enabled = true;
+      $('bgEnabledCheck').checked = true;
+      highlightBgSwatch(photo.bg.color);
+      if (photo.bg.color !== 'transparent') $('customBgColor').value = photo.bg.color;
+      scheduleRender();
+    });
+    $('customBgColor').addEventListener('input', (e) => {
+      photo.bg.color = e.target.value;
+      photo.bg.enabled = true;
+      $('bgEnabledCheck').checked = true;
+      highlightBgSwatch(photo.bg.color);
+      scheduleRender();
+    });
+    $('bgThreshold').addEventListener('input', (e) => {
+      photo.bg.threshold = Number(e.target.value);
+      $('bgThresholdVal').textContent = Number(e.target.value).toFixed(2);
+      scheduleRender();
+    });
+    $('bgFeather').addEventListener('input', (e) => {
+      photo.bg.feather = Number(e.target.value);
+      $('bgFeatherVal').textContent = Number(e.target.value).toFixed(2);
+      scheduleRender();
+    });
+
+    // Region Tabs & Show Area
+    $('regionTabs').addEventListener('click', (e) => {
+      const tab = e.target.closest('.region-tab');
+      if (!tab) return;
+      state.activeRegion = tab.dataset.region;
+      document.querySelectorAll('.region-tab').forEach(t => {
+        t.classList.remove('active-hair', 'active-skin', 'active-cloth');
+        if (t === tab) t.classList.add(REGION_META[state.activeRegion].activeCls);
+      });
+      const m = REGION_META[state.activeRegion];
+      $('activeRegionLabel').textContent = m.label;
+      $('activeRegionLabel').className = m.cls;
+      syncUI(); scheduleRender();
+    });
+    $('topShowAreaBtn').addEventListener('click', () => setShowArea(!state.showArea));
+    $('showAreaCheck').addEventListener('change', (e) => setShowArea(e.target.checked));
+    $('showAllAreasCheck').addEventListener('change', (e) => { state.showAllAreas = e.target.checked; scheduleRender(); });
+    $('overlayOpacity').addEventListener('input', (e) => {
+      state.overlayOpacity = Number(e.target.value) / 100;
+      $('overlayOpacityVal').textContent = `${e.target.value}%`;
+      scheduleRender();
+    });
+
+    // Mask Utilities & Brushes
+    $('autoDetectBtn').addEventListener('click', () => { autoDetectComponents(); pushHistory(); scheduleRender(); showToast('Region masks re-detected.'); });
+    $('featherMaskBtn').addEventListener('click', () => { featherMask(photo.masks[state.activeRegion], photo.width, photo.height, 4); pushHistory(); scheduleRender(); });
+    $('fillMaskBtn').addEventListener('click', () => { photo.masks[state.activeRegion].fill(255); pushHistory(); scheduleRender(); });
+    $('clearMaskBtn').addEventListener('click', () => { photo.masks[state.activeRegion].fill(0); pushHistory(); scheduleRender(); });
+
+    $('brushModes').addEventListener('click', (e) => {
+      const btn = e.target.closest('.mode-btn');
+      if (!btn) return;
+      state.brushMode = btn.dataset.mode;
+      document.querySelectorAll('#brushModes .mode-btn').forEach(b => b.classList.remove('active-blue', 'active-red'));
+      btn.classList.add(state.brushMode === 'erase' ? 'active-red' : 'active-blue');
+      if (state.brushMode !== 'none' && !state.showArea && !state.showAllAreas) setShowArea(true);
+      previewCanvas.style.cursor = state.brushMode === 'none' ? 'default' : 'none';
+    });
+    $('brushSize').addEventListener('input', (e) => { state.brushSize = Number(e.target.value); $('brushSizeVal').textContent = `${state.brushSize}px`; });
+
+    function paintAt(clientX, clientY) {
+      if (!photo.loaded || state.brushMode === 'none') return;
+      const rect = previewCanvas.getBoundingClientRect();
+      const cx = (clientX - rect.left) * (previewCanvas.width / rect.width);
+      const cy = (clientY - rect.top) * (previewCanvas.height / rect.height);
+      const mask = photo.masks[state.activeRegion];
+      const rad = state.brushSize, r2 = rad * rad;
+      const erase = state.brushMode === 'erase';
+      for (let y = Math.max(0, Math.floor(cy - rad)); y <= Math.min(photo.height - 1, Math.ceil(cy + rad)); y++) {
+        for (let x = Math.max(0, Math.floor(cx - rad)); x <= Math.min(photo.width - 1, Math.ceil(cx + rad)); x++) {
+          const d2 = (x - cx) ** 2 + (y - cy) ** 2;
+          if (d2 <= r2) {
+            const delta = 255 * (1 - Math.sqrt(d2) / rad) * 0.7;
+            const idx = y * photo.width + x;
+            mask[idx] = erase ? Math.max(0, mask[idx] - delta) : Math.min(255, mask[idx] + delta);
+          }
+        }
+      }
+      scheduleRender();
+    }
+
+    previewCanvas.addEventListener('pointerdown', (e) => {
+      if (state.brushMode === 'none' || !photo.loaded) return;
+      state.isBrushing = true; previewCanvas.setPointerCapture(e.pointerId); paintAt(e.clientX, e.clientY);
+    });
+    previewCanvas.addEventListener('pointermove', (e) => {
+      const cur = $('brushCursor');
+      if (state.brushMode === 'none' || !photo.loaded) { cur.style.display = 'none'; return; }
+      const rect = previewCanvas.getBoundingClientRect();
+      const d = Math.max(8, state.brushSize * 2 * (rect.width / previewCanvas.width));
+      cur.style.display = 'block';
+      cur.style.width = `${d}px`; cur.style.height = `${d}px`;
+      cur.style.left = `${e.clientX}px`; cur.style.top = `${e.clientY}px`;
+      cur.style.borderColor = state.brushMode === 'erase' ? '#ef4444' : '#38bdf8';
+      if (state.isBrushing) paintAt(e.clientX, e.clientY);
+    });
+    previewCanvas.addEventListener('pointerup', () => { if (state.isBrushing) { state.isBrushing = false; pushHistory(); } });
+    previewCanvas.addEventListener('pointerleave', () => { $('brushCursor').style.display = 'none'; });
+
+    // Region Adjustments
+    ['contrast','saturation','sharpness','blur'].forEach(key => {
+      $(`${key}Slider`).addEventListener('input', (e) => {
+        const v = Number(e.target.value);
+        photo.settings[state.activeRegion][key] = v;
+        $(`${key}Val`).textContent = (key === 'contrast' || key === 'saturation') ? v.toFixed(2) : String(v);
+        scheduleRender();
+      });
+    });
+    document.querySelectorAll('[data-reset-slider]').forEach(el => {
+      el.addEventListener('dblclick', () => {
+        const k = el.dataset.resetSlider;
+        photo.settings[state.activeRegion][k] = defaultAdjust()[k];
+        syncUI(); scheduleRender();
+      });
+    });
+    $('resetRegionBtn').addEventListener('click', () => { photo.settings[state.activeRegion] = defaultAdjust(); pushHistory(); syncUI(); scheduleRender(); });
+
+    // Global Cleanup
+    $('brightnessSlider').addEventListener('input', (e) => { photo.brightness = Number(e.target.value); $('brightnessVal').textContent = Number(e.target.value).toFixed(2); scheduleRender(); });
+    $('autoBalanceBtn').addEventListener('click', () => {
+      const d = photo.srcData.data; let sum = 0, cnt = 0;
+      for (let i = 0; i < d.length; i += 40) { sum += 0.299*d[i] + 0.587*d[i+1] + 0.114*d[i+2]; cnt++; }
+      const avg = sum / Math.max(1, cnt);
+      photo.brightness = Math.max(0.85, Math.min(1.32, 138 / Math.max(40, avg)));
+      photo.settings.skin.contrast = 1.08;
+      photo.settings.hair.contrast = 1.12;
+      pushHistory(); syncUI(); scheduleRender();
+      showToast('Auto-balance applied.');
+    });
+    $('trimSlider').addEventListener('input', (e) => { photo.trimPct = Number(e.target.value); $('trimVal').textContent = `${e.target.value}%`; });
+    $('trimSlider').addEventListener('change', () => rebuildWorkingBuffers(false));
+
+    // Undo / Redo Buttons
+    $('undoBtn').addEventListener('click', () => { if (photo.historyIdx > 0) restoreHistory(photo.historyIdx - 1); });
+    $('redoBtn').addEventListener('click', () => { if (photo.historyIdx < photo.history.length - 1) restoreHistory(photo.historyIdx + 1); });
+
+    // Guides & Zoom
+    $('passportGuideSelect').addEventListener('change', (e) => { state.guide = e.target.value; scheduleRender(); });
+    $('zoomModes').addEventListener('click', (e) => {
+      const btn = e.target.closest('.zoom-btn'); if (!btn) return;
+      state.zoomMode = btn.dataset.zoom;
+      document.querySelectorAll('.zoom-btn').forEach(b => b.classList.toggle('active-blue', b === btn));
+      applyZoom();
+    });
+
+    /* ============================================================
+       COMPLETE KEYBOARD BINDINGS
+       ============================================================ */
+    window.addEventListener('keydown', (e) => {
+      const tag = e.target.tagName;
+      if (tag === 'INPUT' && (e.target.type === 'text' || e.target.type === 'search' || e.target.type === 'email')) return;
+      if (tag === 'TEXTAREA') return;
+
+      const k = e.key.toLowerCase();
+      const mod = e.ctrlKey || e.metaKey;
+
+      if (e.code === 'Space') {
+        e.preventDefault();
+        if (!e.repeat) setHoldOriginal(true);
+        return;
+      }
+
+      if (mod && k === 'z') { e.preventDefault(); if (photo.historyIdx > 0) restoreHistory(photo.historyIdx - 1); return; }
+      if (mod && k === 'y') { e.preventDefault(); if (photo.historyIdx < photo.history.length - 1) restoreHistory(photo.historyIdx + 1); return; }
+
+      if (mod) return; // Don't hijack other Ctrl/Cmd shortcuts like Ctrl+V
+
+      if (k === 'o' || k === 'u') { e.preventDefault(); $('fileInput').click(); }
+      else if (k === 'z') { e.preventDefault(); if (photo.historyIdx > 0) restoreHistory(photo.historyIdx - 1); }
+      else if (k === 'y') { e.preventDefault(); if (photo.historyIdx < photo.history.length - 1) restoreHistory(photo.historyIdx + 1); }
+      else if (k === 'i') { e.preventDefault(); openModal('infoModal'); }
+      else if (k === 't') { e.preventDefault(); toggleTheme(); }
+      else if (k === 'a') { e.preventDefault(); if (photo.loaded) ensureModelLoaded().then(() => runAutoRemove(false)); }
+      else if (k === 'p') { e.preventDefault(); if (photo.loaded) downloadPNG(); }
+      else if (k === 's' || k === 'j') { e.preventDefault(); if (photo.loaded) downloadJPG(); }
+      else if (e.key === 'Escape') {
+        closeModal('downloadModal'); closeModal('infoModal'); closeModal('shortcutsModal');
+      }
+    });
+
+    window.addEventListener('keyup', (e) => {
+      if (e.code === 'Space') setHoldOriginal(false);
+    });
+
+    /* ============================================================
+       BOOT: AUTO-CHECK & AUTO-DOWNLOAD MODEL IF MISSING
+       ============================================================ */
+    syncUI();
+    ensureModelLoaded();
+  </script>
+</body>
+</html>
