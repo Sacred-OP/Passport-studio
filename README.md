@@ -45,8 +45,3 @@ A fast, privacy-focused, single-file web application for editing passport and ID
 ## 🚀 Run Locally
 
 Because MediaPipe WASM and IndexedDB caching require an HTTP/HTTPS origin, serve the folder locally rather than opening `index.html` via `file://`:
-
-1. Clone the repository:
-   ```bash
-   git clone [https://github.com/your-username/passport-studio-pro.git](https://github.com/your-username/passport-studio-pro.git)
-   cd passport-studio-pro
